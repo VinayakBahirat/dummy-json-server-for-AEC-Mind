@@ -1,9 +1,3582 @@
 {
-  "posts": [
-    { "id": 1, "title": "json-server", "author": "typicode" }
+  "pages": [
+    {
+      "id": 1,
+      "slug": "projects",
+      "components": [
+        {
+          "type": "TitleHeader",
+          "props": {
+            "title": "Projects",
+            "subtitle": "What we've built"
+          }
+        },
+        {
+          "type": "ProjectGrid",
+          "props": {
+            "limit": 9
+          }
+        }
+      ]
+    }
   ],
-  "comments": [
-    { "id": 1, "body": "some comment", "postId": 1 }
+  "pageConfigs": [
+    {
+      "id": 1,
+      "slug": "projects",
+      "header": {
+        "title": "Projects Dashboard",
+        "subtitle": "Manage and browse your active and completed projects",
+        "subtitleMobile": "Manage your projects",
+        "iconName": "Building2",
+        "bgGradient": "from-blue-600 via-indigo-600 to-purple-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-blue-100"
+      },
+      "statsCards": [
+        {
+          "iconName": "Building",
+          "count": 27,
+          "labelMobile": "Total",
+          "labelDesktop": "Total Projects",
+          "bgColor": "bg-gradient-to-br from-blue-500 to-blue-600"
+        },
+        {
+          "iconName": "TrendingUp",
+          "count": 18,
+          "labelMobile": "Active",
+          "labelDesktop": "Active",
+          "bgColor": "bg-gradient-to-br from-green-500 to-green-600"
+        },
+        {
+          "iconName": "Clock",
+          "count": 4,
+          "labelMobile": "Review",
+          "labelDesktop": "In Review",
+          "bgColor": "bg-gradient-to-br from-amber-500 to-orange-500"
+        },
+        {
+          "iconName": "Leaf",
+          "count": 82,
+          "labelMobile": "Avg Score",
+          "labelDesktop": "Avg Sustainability",
+          "bgColor": "bg-gradient-to-br from-emerald-500 to-emerald-600"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "leaderboards",
+      "header": {
+        "title": "Performance Leaderboards",
+        "subtitle": "Gamified sustainability and design performance tracking",
+        "subtitleMobile": "Sustainability & design competition",
+        "iconName": "Trophy",
+        "bgGradient": "from-amber-600 via-orange-600 to-red-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-amber-100"
+      },
+      "statsCards": []
+    },
+    {
+      "id": 2,
+      "slug": "program",
+      "header": {
+        "title": "Program Management",
+        "subtitle": "Define and manage spatial programs, requirements, and adjacencies for your projects",
+        "subtitleMobile": "Manage spatial programs",
+        "iconName": "Layers",
+        "bgGradient": "from-indigo-600 via-purple-600 to-pink-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-indigo-100"
+      },
+      "statsCards": []
+    },
+    {
+      "id": 3,
+      "slug": "teams",
+      "header": {
+        "title": "Team Directory",
+        "subtitle": "Connect with colleagues and find expertise across the firm",
+        "subtitleMobile": "Team members & expertise",
+        "iconName": "Users",
+        "bgGradient": "from-blue-600 via-indigo-600 to-purple-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-blue-100"
+      },
+      "statsCards": []
+    },
+    {
+      "id": 4,
+      "slug": "meetings",
+      "header": {
+        "title": "Meetings Hub",
+        "subtitle": "Manage your calendar, join meetings, and review summaries",
+        "subtitleMobile": "Manage meetings & calendar",
+        "iconName": "CalendarDays",
+        "bgGradient": "from-indigo-600 via-purple-600 to-pink-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-purple-100"
+      },
+      "statsCards": [
+        {
+          "iconName": "Calendar",
+          "count": 5,
+          "labelMobile": "Today",
+          "labelDesktop": "Meetings Today",
+          "bgColor": "bg-gradient-to-br from-blue-500 to-blue-600"
+        },
+        {
+          "iconName": "Users",
+          "count": 32,
+          "labelMobile": "Participants",
+          "labelDesktop": "Participants",
+          "bgColor": "bg-gradient-to-br from-green-500 to-green-600"
+        },
+        {
+          "iconName": "Clock",
+          "count": "4.5h",
+          "labelMobile": "Total Time",
+          "labelDesktop": "Total Time",
+          "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600"
+        },
+        {
+          "iconName": "FileText",
+          "count": 3,
+          "labelMobile": "Summaries",
+          "labelDesktop": "AI Summaries",
+          "bgColor": "bg-gradient-to-br from-amber-500 to-orange-500",
+          "trend": "+2",
+          "trendText": "this week"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "contracts",
+      "header": {
+        "title": "Contract Management",
+        "subtitle": "Manage contracts, legal documents, and risk analysis with AI-powered insights",
+        "subtitleMobile": "Manage contracts & risks",
+        "iconName": "Gavel",
+        "bgGradient": "from-indigo-600 via-purple-600 to-blue-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-purple-100"
+      },
+      "statsCards": [
+        {
+          "iconName": "FileText",
+          "count": 4,
+          "labelMobile": "Total",
+          "labelDesktop": "Total Contracts",
+          "bgColor": "bg-gradient-to-br from-blue-500 to-blue-600"
+        },
+        {
+          "iconName": "CheckCircle",
+          "count": 1,
+          "labelMobile": "Active",
+          "labelDesktop": "Active",
+          "bgColor": "bg-gradient-to-br from-green-500 to-green-600"
+        },
+        {
+          "iconName": "AlertTriangle",
+          "count": 1,
+          "labelMobile": "High Risk",
+          "labelDesktop": "High Risk",
+          "bgColor": "bg-gradient-to-br from-red-500 to-red-600"
+        },
+        {
+          "iconName": "DollarSign",
+          "count": "$27.5M",
+          "labelMobile": "Total Value",
+          "labelDesktop": "Portfolio Value",
+          "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "ca",
+      "header": {
+        "title": "Construction Administration",
+        "subtitle": "Manage RFIs, submittals, bulletins, and construction documentation",
+        "subtitleMobile": "RFIs, submittals & bulletins",
+        "iconName": "Hammer",
+        "bgGradient": "from-orange-600 via-red-600 to-pink-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-orange-100"
+      },
+      "statsCards": [
+        {
+          "iconName": "MessageSquare",
+          "count": 8,
+          "labelMobile": "Open RFIs",
+          "labelDesktop": "Open RFIs",
+          "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+          "trend": "+2",
+          "trendText": "this week",
+          "trendColorInverted": true
+        },
+        {
+          "iconName": "FileText",
+          "count": 12,
+          "labelMobile": "Pending",
+          "labelDesktop": "Pending Submittals",
+          "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+          "trend": "-1",
+          "trendText": "this week",
+          "trendColorInverted": true
+        },
+        {
+          "iconName": "AlertTriangle",
+          "count": 3,
+          "labelMobile": "Overdue",
+          "labelDesktop": "Overdue Items",
+          "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+          "trend": "0",
+          "trendText": "this week",
+          "trendColorInverted": true
+        },
+        {
+          "iconName": "Clock",
+          "count": 4.2,
+          "labelMobile": "Response",
+          "labelDesktop": "Avg Response Time",
+          "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+          "trend": "-0.8d",
+          "trendText": "this week",
+          "trendColorInverted": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "assets",
+      "header": {
+        "title": "Asset Library",
+        "subtitle": "Browse and manage project photos, documents, and media assets",
+        "subtitleMobile": "Browse project assets",
+        "iconName": "Image",
+        "bgGradient": "from-pink-600 via-rose-600 to-orange-600",
+        "iconBgClass": "bg-white/20",
+        "textColorClass": "text-white",
+        "subtitleColorClass": "text-pink-100"
+      },
+      "statsCards": []
+    }
   ],
-  "profile": { "name": "typicode" }
+  "settings": {
+    "profile": {
+      "labels": {
+        "title": "Personal Profile",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "role": "Role",
+        "email": "Email"
+      },
+      "defaults": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "john.doe@company.com",
+        "role": "architect"
+      },
+      "roleOptions": [
+        {
+          "value": "architect",
+          "label": "Senior Architect"
+        },
+        {
+          "value": "pm",
+          "label": "Project Manager"
+        },
+        {
+          "value": "engineer",
+          "label": "Engineer"
+        },
+        {
+          "value": "designer",
+          "label": "Designer"
+        }
+      ]
+    },
+    "theme": {
+      "title": "Appearance",
+      "darkMode": {
+        "label": "Dark Mode",
+        "description": "Toggle between light and dark theme"
+      },
+      "fontSize": {
+        "label": "Font Size",
+        "defaultValue": "medium",
+        "options": [
+          {
+            "value": "small",
+            "label": "Small"
+          },
+          {
+            "value": "medium",
+            "label": "Medium"
+          },
+          {
+            "value": "large",
+            "label": "Large"
+          }
+        ]
+      }
+    },
+    "ai": {
+      "title": "AI Model Settings",
+      "model": {
+        "label": "Preferred AI Model",
+        "defaultValue": "gpt4",
+        "options": [
+          {
+            "value": "gpt4",
+            "label": "GPT-4"
+          },
+          {
+            "value": "claude",
+            "label": "Claude"
+          },
+          {
+            "value": "llama",
+            "label": "LLaMA"
+          }
+        ]
+      },
+      "detailedResponses": {
+        "label": "Detailed Responses",
+        "description": "Get more comprehensive answers",
+        "defaultChecked": true
+      },
+      "autoSuggest": {
+        "label": "Auto-suggest Questions",
+        "description": "Show contextual follow-up suggestions",
+        "defaultChecked": true
+      }
+    },
+    "sources": {
+      "title": "Source Connections",
+      "integrations": [
+        {
+          "name": "Microsoft Outlook",
+          "status": "connected",
+          "description": "Calendar and email integration",
+          "lastSync": "2 minutes ago"
+        },
+        {
+          "name": "Microsoft Teams",
+          "status": "connected",
+          "description": "Meeting transcription and recording",
+          "lastSync": "5 minutes ago"
+        },
+        {
+          "name": "Deltek",
+          "status": "disconnected",
+          "description": "Project management and time tracking",
+          "lastSync": "Never"
+        },
+        {
+          "name": "Autodesk Construction Cloud",
+          "status": "connected",
+          "description": "BIM and document management",
+          "lastSync": "1 hour ago"
+        }
+      ]
+    },
+    "notifications": {
+      "title": "Notifications",
+      "items": [
+        {
+          "label": "Meeting Reminders",
+          "description": "Get notified before meetings start",
+          "defaultChecked": true
+        },
+        {
+          "label": "Project Updates",
+          "description": "Notifications for project changes",
+          "defaultChecked": true
+        },
+        {
+          "label": "AI Insights",
+          "description": "Proactive suggestions and insights",
+          "defaultChecked": true
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy & Security",
+      "retention": {
+        "label": "Data Retention",
+        "description": "How long to keep conversation history",
+        "defaultValue": "90days",
+        "options": [
+          {
+            "value": "30days",
+            "label": "30 days"
+          },
+          {
+            "value": "90days",
+            "label": "90 days"
+          },
+          {
+            "value": "1year",
+            "label": "1 year"
+          },
+          {
+            "value": "forever",
+            "label": "Forever"
+          }
+        ],
+        "triggerClassName": "w-32"
+      },
+      "notice": {
+        "iconLabel": "Shield",
+        "text": "Your data is encrypted and stored securely. AEC Mind is designed for professional use and not for collecting PII or securing highly sensitive data."
+      }
+    }
+  },
+  "learningCourses": [
+    {
+      "id": "course-1",
+      "title": "Intro to BIM Workflow",
+      "category": "BIM & Technology",
+      "type": "video_course",
+      "duration": "3.5h",
+      "level": "beginner",
+      "rating": 4.7,
+      "enrollments": 1245,
+      "progress": 0,
+      "instructor": "Alex Thompson",
+      "description": "Foundational BIM concepts, project setup, and collaboration basics.",
+      "lessons": 12,
+      "thumbnail": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800",
+      "tags": [
+        "BIM",
+        "Revit",
+        "Standards"
+      ],
+      "lastUpdated": "2024-03-10",
+      "isRequired": false
+    },
+    {
+      "id": "course-2",
+      "title": "Sustainable Design Essentials",
+      "category": "Sustainability",
+      "type": "interactive_course",
+      "duration": "2h",
+      "level": "intermediate",
+      "rating": 4.8,
+      "enrollments": 860,
+      "progress": 65,
+      "instructor": "Dr. Emily Rodriguez",
+      "description": "Applying sustainable strategies across site, envelope, and MEP.",
+      "lessons": 10,
+      "thumbnail": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800",
+      "tags": [
+        "LEED",
+        "LCA",
+        "Energy"
+      ],
+      "lastUpdated": "2024-02-20",
+      "isRequired": true
+    },
+    {
+      "id": "course-3",
+      "title": "AEC Mind Platform Training",
+      "category": "Platform Training",
+      "type": "guided_tour",
+      "duration": "1.5h",
+      "level": "beginner",
+      "rating": 4.5,
+      "enrollments": 540,
+      "progress": 100,
+      "instructor": "Sarah Johnson",
+      "description": "Step-by-step guide to navigate features, dashboards, and workflows.",
+      "lessons": 8,
+      "thumbnail": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=800",
+      "tags": [
+        "Training",
+        "Onboarding"
+      ],
+      "lastUpdated": "2024-01-15",
+      "isRequired": false
+    }
+  ],
+  "learningTemplates": [
+    {
+      "id": "template-1",
+      "name": "Employee Handbook Template",
+      "category": "HR Documents",
+      "description": "Comprehensive employee handbook template with AEC-specific policies",
+      "type": "template",
+      "lastUpdated": "2024-01-15",
+      "downloads": 45
+    },
+    {
+      "id": "template-2",
+      "name": "Project Onboarding Guide",
+      "category": "Project Management",
+      "description": "Standard onboarding process for new team members joining projects",
+      "type": "template",
+      "lastUpdated": "2024-02-10",
+      "downloads": 32
+    },
+    {
+      "id": "template-3",
+      "name": "BIM Standards Documentation",
+      "category": "Technical Standards",
+      "description": "Firm-wide BIM modeling standards and best practices",
+      "type": "template",
+      "lastUpdated": "2024-02-28",
+      "downloads": 67
+    }
+  ],
+  "learningCertificates": [
+    {
+      "id": "1",
+      "title": "AEC Mind Platform Certified",
+      "subtitle": "Platform proficiency certification",
+      "issuer": "AEC Mind",
+      "date": "2024-03-01",
+      "inProgress": false,
+      "progress": 100,
+      "downloads": 45,
+      "color": "green",
+      "icon": "Award"
+    },
+    {
+      "id": "2",
+      "title": "Sustainable Design Specialist",
+      "subtitle": "Advanced sustainability certification",
+      "issuer": "Green Building Council",
+      "inProgress": true,
+      "progress": 65,
+      "downloads": 0,
+      "color": "blue",
+      "icon": "Leaf"
+    }
+  ],
+  "learningStats": [
+    {
+      "iconName": "CheckCircle",
+      "count": 3,
+      "labelMobile": "Courses",
+      "labelDesktop": "Courses Completed",
+      "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600"
+    },
+    {
+      "iconName": "Clock",
+      "count": 24,
+      "labelMobile": "Hours",
+      "labelDesktop": "Hours Learned",
+      "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600"
+    },
+    {
+      "iconName": "Award",
+      "count": 2,
+      "labelMobile": "Certificates",
+      "labelDesktop": "Certificates Earned",
+      "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600"
+    },
+    {
+      "iconName": "TrendingUp",
+      "count": 7,
+      "labelMobile": "Streak",
+      "labelDesktop": "Current Streak",
+      "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600"
+    }
+  ],
+  "learningFilters": {
+    "searchPlaceholder": {
+      "mobile": "Search courses...",
+      "desktop": "Search courses, topics, instructors..."
+    },
+    "categories": [
+      "BIM & Technology",
+      "Sustainability",
+      "Platform Training",
+      "Design Standards",
+      "Project Management",
+      "Codes & Standards"
+    ],
+    "levels": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ]
+  },
+  "savedQueries": [
+    {
+      "id": "1",
+      "title": "Civic Center project timeline and milestones",
+      "type": "query",
+      "project": "Civic Center",
+      "savedDate": "2 days ago",
+      "category": "Project Management",
+      "tags": [
+        "timeline",
+        "milestones",
+        "civic-center"
+      ],
+      "isFavorite": true,
+      "query": "Show me the timeline and milestones for the Civic Center project",
+      "sharedCount": 3
+    },
+    {
+      "id": "2",
+      "title": "Team structure for Westline Tower",
+      "type": "query",
+      "project": "Westline Tower",
+      "savedDate": "1 week ago",
+      "category": "Team Management",
+      "tags": [
+        "team",
+        "structure",
+        "westline"
+      ],
+      "isFavorite": false,
+      "query": "What is the current team structure for Westline Tower project?",
+      "sharedCount": 1
+    }
+  ],
+  "bookmarkedDocuments": [
+    {
+      "id": "1",
+      "title": "Design Development Report - Civic Center",
+      "project": "Civic Center",
+      "fileType": "PDF",
+      "size": "2.4 MB",
+      "savedDate": "3 days ago",
+      "url": "/documents/civic-center-design-dev.pdf",
+      "downloads": 12,
+      "isFavorite": true
+    },
+    {
+      "id": "2",
+      "title": "Structural Analysis - Westline Tower",
+      "project": "Westline Tower",
+      "fileType": "PDF",
+      "size": "5.1 MB",
+      "savedDate": "1 week ago",
+      "url": "/documents/westline-structural-analysis.pdf",
+      "downloads": 8,
+      "isFavorite": false
+    }
+  ],
+  "frequentQueries": [
+    {
+      "id": "1",
+      "query": "Show me project status updates",
+      "frequency": 15,
+      "lastUsed": "Today",
+      "project": "Multiple Projects",
+      "tags": [
+        "status",
+        "updates",
+        "projects"
+      ],
+      "isFavorite": false
+    },
+    {
+      "id": "2",
+      "query": "What's the team availability this week?",
+      "frequency": 12,
+      "lastUsed": "Yesterday",
+      "project": "Team Management",
+      "tags": [
+        "team",
+        "availability",
+        "schedule"
+      ],
+      "isFavorite": true
+    }
+  ],
+  "searchFrequentQueries": [
+    {
+      "id": "s1",
+      "query": "Show recent document changes and updates",
+      "frequency": 7,
+      "lastUsed": "5 days ago",
+      "project": "Document Management",
+      "tags": [
+        "documents",
+        "changes",
+        "updates"
+      ],
+      "isFavorite": true
+    },
+    {
+      "id": "s2",
+      "query": "Civic Center project timeline and milestones",
+      "frequency": 12,
+      "lastUsed": "Today",
+      "project": "Civic Center",
+      "tags": [
+        "timeline",
+        "milestones",
+        "civic-center"
+      ],
+      "isFavorite": false
+    }
+  ],
+  "searchQuickFilters": [
+    {
+      "id": "recent-documents",
+      "label": "Recent Documents",
+      "iconName": "FileText",
+      "description": "View recently accessed documents"
+    },
+    {
+      "id": "weekly-chats",
+      "label": "This Week's Chats",
+      "iconName": "MessageSquare",
+      "description": "Browse conversations from this week"
+    },
+    {
+      "id": "meeting-notes",
+      "label": "Meeting Notes",
+      "iconName": "Calendar",
+      "description": "Access meeting notes and recordings"
+    },
+    {
+      "id": "active-projects",
+      "label": "Active Projects",
+      "iconName": "Building",
+      "description": "View currently active projects"
+    }
+  ],
+  "demoHeader": {
+    "texts": {
+      "title": "AEC Mind Demo",
+      "subtitle": "Experience intelligent project assistance in action",
+      "progressLabel": "Progress:",
+      "startLabel": "Start Demo",
+      "continueLabel": "Continue",
+      "pauseLabel": "Pause",
+      "resetLabel": "Reset"
+    }
+  },
+  "demoQuestions": [
+    "Which team worked on the Riverfront Library and who was the project manager?",
+    "Find headshots and bios of the Civic Center team",
+    "Show RFP descriptions for past mixed-use projects",
+    "Summarize yesterday's client call",
+    "What was the average patient room size in past healthcare projects?",
+    "Do we have a timber canopy Revit family from a school project?"
+  ],
+  "demoResponses": [
+    {
+      "content": "The Riverfront Library project was led by a multidisciplinary team between 2019–2022, specializing in civic, sustainable, and community-first design.",
+      "sources": [
+        {
+          "name": "Project Memory Database",
+          "relevance": 98,
+          "type": "database"
+        },
+        {
+          "name": "Riverfront Library Project Files",
+          "relevance": 96,
+          "type": "document"
+        },
+        {
+          "name": "Team Archive 2019-2022",
+          "relevance": 94,
+          "type": "database"
+        }
+      ],
+      "confidence": 97,
+      "projectType": "riverfront-library"
+    },
+    {
+      "content": "Found 6 core team members associated with the Civic Center project. Download assets or preview below:",
+      "sources": [
+        {
+          "name": "HR Database",
+          "relevance": 98,
+          "type": "database"
+        },
+        {
+          "name": "Civic Center Project Files",
+          "relevance": 96,
+          "type": "document"
+        },
+        {
+          "name": "Team Asset Library",
+          "relevance": 94,
+          "type": "database"
+        }
+      ],
+      "confidence": 97,
+      "projectType": "team-headshots"
+    },
+    {
+      "content": "Found 3 relevant RFPs: • Marina Crossings (2023): 600K SF residential/retail, LEED Gold intent. • Parkway Hub (2022): Transit-oriented development, 9-story residential over podium retail. • Eastline District (2021): Mixed-use revitalization with civic plaza.",
+      "sources": [
+        {
+          "name": "RFP Database",
+          "relevance": 98,
+          "type": "database"
+        },
+        {
+          "name": "Marina Crossings RFP",
+          "relevance": 96,
+          "type": "document"
+        },
+        {
+          "name": "Mixed-Use Project Archive",
+          "relevance": 94,
+          "type": "database"
+        }
+      ],
+      "confidence": 97,
+      "projectType": "mixed-use-rfp"
+    },
+    {
+      "content": "CLIENT_CALL_SUMMARY",
+      "sources": [
+        {
+          "name": "Meeting Transcript - Aug 5, 2025",
+          "relevance": 98,
+          "type": "document"
+        },
+        {
+          "name": "Cultural Center Project Files",
+          "relevance": 95,
+          "type": "document"
+        },
+        {
+          "name": "Client Communication Log",
+          "relevance": 92,
+          "type": "database"
+        }
+      ],
+      "confidence": 96,
+      "projectType": "client-call"
+    },
+    {
+      "content": "Across 7 recent healthcare projects, the average patient room size was 258 sq ft. The smallest was 235 sq ft (New Hope Clinic), and the largest was 285 sq ft (Southridge Medical Center).",
+      "sources": [
+        {
+          "name": "Healthcare Project Database",
+          "relevance": 98,
+          "type": "database"
+        },
+        {
+          "name": "New Hope Clinic - Room Plans",
+          "relevance": 95,
+          "type": "document"
+        },
+        {
+          "name": "Southridge Medical Center",
+          "relevance": 93,
+          "type": "document"
+        }
+      ],
+      "confidence": 96,
+      "projectType": "healthcare"
+    },
+    {
+      "content": "Yes — a parametric timber canopy family was created for the Hillcrest Primary School project. Available in: Revit > Libraries > Education > Hillcrest > Timber_Canopy_2023.rfa",
+      "sources": [
+        {
+          "name": "Revit Family Library",
+          "relevance": 98,
+          "type": "database"
+        },
+        {
+          "name": "Hillcrest Primary School",
+          "relevance": 96,
+          "type": "document"
+        },
+        {
+          "name": "Timber_Canopy_2023.rfa",
+          "relevance": 94,
+          "type": "revit"
+        }
+      ],
+      "confidence": 97,
+      "projectType": "school"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Hillcrest Primary School",
+      "type": "Education",
+      "phase": "Completed",
+      "location": "Hillcrest, CA",
+      "client": "Hillcrest School District",
+      "budget": "$28M",
+      "team": 11,
+      "startDate": "Feb 2023",
+      "status": "completed",
+      "progress": 100,
+      "color": "from-amber-500 to-yellow-500",
+      "accentColor": "amber",
+      "specialFeature": "Parametric Timber Canopy",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Southridge Medical Center",
+      "type": "Healthcare",
+      "phase": "Completed",
+      "location": "Southridge, CA",
+      "client": "Southridge Health Systems",
+      "budget": "$95M",
+      "team": 15,
+      "startDate": "Jan 2023",
+      "status": "completed",
+      "progress": 100,
+      "color": "from-purple-500 to-purple-600",
+      "accentColor": "purple",
+      "roomSize": "285 sq ft",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Civic Center Renovation",
+      "type": "Mixed-Use",
+      "phase": "Design Development",
+      "location": "Downtown, CA",
+      "client": "City of San Francisco",
+      "budget": "$85M",
+      "team": 12,
+      "startDate": "Jan 2024",
+      "status": "active",
+      "progress": 65,
+      "color": "from-blue-500 to-blue-600",
+      "accentColor": "blue"
+    },
+    {
+      "id": 4,
+      "name": "Westline Tower",
+      "type": "Commercial",
+      "phase": "Construction Documents",
+      "location": "Financial District, CA",
+      "client": "Westline Properties",
+      "budget": "$120M",
+      "team": 18,
+      "startDate": "Mar 2024",
+      "status": "active",
+      "progress": 40,
+      "color": "from-green-500 to-green-600",
+      "accentColor": "green"
+    },
+    {
+      "id": 5,
+      "name": "New Hope Clinic",
+      "type": "Healthcare",
+      "phase": "Completed",
+      "location": "Mission District, CA",
+      "client": "New Hope Healthcare",
+      "budget": "$32M",
+      "team": 9,
+      "startDate": "Mar 2023",
+      "status": "completed",
+      "progress": 100,
+      "color": "from-emerald-500 to-emerald-600",
+      "accentColor": "emerald",
+      "roomSize": "235 sq ft"
+    },
+    {
+      "id": 6,
+      "name": "Marina District Housing",
+      "type": "Residential",
+      "phase": "Schematic Design",
+      "location": "Marina, CA",
+      "client": "Bay Area Housing",
+      "budget": "$45M",
+      "team": 8,
+      "startDate": "Nov 2023",
+      "status": "active",
+      "progress": 85,
+      "color": "from-indigo-500 to-indigo-600",
+      "accentColor": "indigo"
+    },
+    {
+      "id": 7,
+      "name": "Tech Campus Phase 2",
+      "type": "Corporate",
+      "phase": "Completed",
+      "location": "South Bay, CA",
+      "client": "TechCorp Inc.",
+      "budget": "$200M",
+      "team": 25,
+      "startDate": "Jun 2023",
+      "status": "completed",
+      "progress": 100,
+      "color": "from-orange-500 to-red-500",
+      "accentColor": "orange"
+    }
+  ],
+  "sustainability": [
+    {
+      "id": 1,
+      "overallScore": 85,
+      "integration": {
+        "completed": 8,
+        "total": 10
+      },
+      "site": {
+        "completed": 6,
+        "total": 8
+      },
+      "energyPredicted": {
+        "completed": 12,
+        "total": 15
+      },
+      "energyPostOcc": {
+        "completed": 3,
+        "total": 10
+      },
+      "embodiedCarbon": {
+        "completed": 7,
+        "total": 12
+      },
+      "health": {
+        "completed": 9,
+        "total": 12
+      },
+      "water": {
+        "completed": 5,
+        "total": 8
+      },
+      "meetsTargets": true
+    },
+    {
+      "id": 2,
+      "overallScore": 92,
+      "integration": {
+        "completed": 10,
+        "total": 10
+      },
+      "site": {
+        "completed": 8,
+        "total": 8
+      },
+      "energyPredicted": {
+        "completed": 15,
+        "total": 15
+      },
+      "energyPostOcc": {
+        "completed": 8,
+        "total": 10
+      },
+      "embodiedCarbon": {
+        "completed": 11,
+        "total": 12
+      },
+      "health": {
+        "completed": 12,
+        "total": 12
+      },
+      "water": {
+        "completed": 7,
+        "total": 8
+      },
+      "meetsTargets": true
+    },
+    {
+      "id": 3,
+      "overallScore": 67,
+      "integration": {
+        "completed": 6,
+        "total": 10
+      },
+      "site": {
+        "completed": 5,
+        "total": 8
+      },
+      "energyPredicted": {
+        "completed": 9,
+        "total": 15
+      },
+      "energyPostOcc": {
+        "completed": 0,
+        "total": 10
+      },
+      "embodiedCarbon": {
+        "completed": 4,
+        "total": 12
+      },
+      "health": {
+        "completed": 7,
+        "total": 12
+      },
+      "water": {
+        "completed": 3,
+        "total": 8
+      },
+      "meetsTargets": false
+    },
+    {
+      "id": 4,
+      "overallScore": 78,
+      "integration": {
+        "completed": 7,
+        "total": 10
+      },
+      "site": {
+        "completed": 6,
+        "total": 8
+      },
+      "energyPredicted": {
+        "completed": 11,
+        "total": 15
+      },
+      "energyPostOcc": {
+        "completed": 2,
+        "total": 10
+      },
+      "embodiedCarbon": {
+        "completed": 8,
+        "total": 12
+      },
+      "health": {
+        "completed": 8,
+        "total": 12
+      },
+      "water": {
+        "completed": 6,
+        "total": 8
+      },
+      "meetsTargets": true
+    }
+  ],
+  "programTemplates": [
+    {
+      "id": 1,
+      "name": "K-12 School Template",
+      "type": "Educational",
+      "spaces": [
+        "Classrooms",
+        "Library",
+        "Gymnasium",
+        "Cafeteria",
+        "Administration"
+      ],
+      "efficiency": 0.75,
+      "description": "Standard elementary/middle school program"
+    },
+    {
+      "id": 2,
+      "name": "Acute Care Hospital",
+      "type": "Healthcare",
+      "spaces": [
+        "Patient Rooms",
+        "Operating Suites",
+        "Emergency",
+        "Imaging",
+        "Laboratory"
+      ],
+      "efficiency": 0.7,
+      "description": "General acute care hospital program"
+    },
+    {
+      "id": 3,
+      "name": "Office Building",
+      "type": "Commercial",
+      "spaces": [
+        "Office Space",
+        "Meeting Rooms",
+        "Reception",
+        "Break Areas",
+        "Support"
+      ],
+      "efficiency": 0.82,
+      "description": "Standard office building program"
+    }
+  ],
+  "programPhases": [
+    "Programming",
+    "Schematic Design",
+    "Design Development",
+    "Construction Documents"
+  ],
+  "activePrograms": [
+    {
+      "id": 1,
+      "projectName": "Hillcrest Primary School",
+      "phase": "Schematic Design",
+      "totalArea": 85000,
+      "targetArea": 90000,
+      "efficiency": 0.78,
+      "targetEfficiency": 0.75,
+      "lastUpdated": "2024-03-15",
+      "neoBimModel": "hillcrest_v2.3.nb",
+      "spaces": [
+        {
+          "type": "Classrooms",
+          "count": 24,
+          "unitArea": 750,
+          "totalArea": 18000,
+          "targetArea": 18000,
+          "requirements": [
+            "Natural light",
+            "Acoustic isolation",
+            "Flexible furniture"
+          ],
+          "adjacencies": [
+            "Corridor",
+            "Storage",
+            "Outdoor play area"
+          ]
+        },
+        {
+          "type": "Library/Media Center",
+          "count": 1,
+          "unitArea": 3500,
+          "totalArea": 3500,
+          "targetArea": 4000,
+          "requirements": [
+            "High ceilings",
+            "Natural light",
+            "Quiet zones"
+          ],
+          "adjacencies": [
+            "Main entrance",
+            "Classrooms",
+            "Administration"
+          ]
+        },
+        {
+          "type": "Gymnasium",
+          "count": 1,
+          "unitArea": 4200,
+          "totalArea": 4200,
+          "targetArea": 4500,
+          "requirements": [
+            "32ft ceiling height",
+            "Acoustic treatment",
+            "Storage"
+          ],
+          "adjacencies": [
+            "Outdoor courts",
+            "Locker rooms",
+            "Main corridor"
+          ]
+        },
+        {
+          "type": "Cafeteria/Kitchen",
+          "count": 1,
+          "unitArea": 2800,
+          "totalArea": 2800,
+          "targetArea": 3000,
+          "requirements": [
+            "Commercial kitchen",
+            "Serving line",
+            "Outdoor access"
+          ],
+          "adjacencies": [
+            "Kitchen",
+            "Outdoor dining",
+            "Main circulation"
+          ]
+        },
+        {
+          "type": "Administration",
+          "count": 1,
+          "unitArea": 1500,
+          "totalArea": 1500,
+          "targetArea": 1500,
+          "requirements": [
+            "Main entrance proximity",
+            "Security view",
+            "Meeting room"
+          ],
+          "adjacencies": [
+            "Main entrance",
+            "Reception",
+            "Staff parking"
+          ]
+        },
+        {
+          "type": "Support Spaces",
+          "count": 1,
+          "unitArea": 8500,
+          "totalArea": 8500,
+          "targetArea": 9000,
+          "requirements": [
+            "Storage",
+            "MEP rooms",
+            "Circulation",
+            "Restrooms"
+          ],
+          "adjacencies": [
+            "All major spaces",
+            "Service access"
+          ]
+        }
+      ],
+      "performance": {
+        "programCompliance": 94,
+        "adjacencyScore": 87,
+        "efficiencyRatio": 78,
+        "daylightAccess": 92,
+        "circulationRatio": 22
+      },
+      "massStudies": [
+        {
+          "id": 1,
+          "name": "Option A - Linear Bar",
+          "floors": 2,
+          "footprint": 42500,
+          "height": 35,
+          "daylightScore": 85,
+          "efficiency": 0.76,
+          "notes": "East-west orientation, courtyards for natural light"
+        },
+        {
+          "id": 2,
+          "name": "Option B - L-Shaped",
+          "floors": 2,
+          "footprint": 45000,
+          "height": 35,
+          "daylightScore": 92,
+          "efficiency": 0.74,
+          "notes": "Better adjacencies, protected outdoor spaces"
+        },
+        {
+          "id": 3,
+          "name": "Option C - Compact Square",
+          "floors": 3,
+          "footprint": 28500,
+          "height": 45,
+          "daylightScore": 78,
+          "efficiency": 0.82,
+          "notes": "Smaller footprint, potential daylighting issues"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "projectName": "Southridge Medical Center",
+      "phase": "Design Development",
+      "totalArea": 125000,
+      "targetArea": 120000,
+      "efficiency": 0.72,
+      "targetEfficiency": 0.7,
+      "lastUpdated": "2024-03-18",
+      "neoBimModel": "southridge_medical_v1.8.nb",
+      "spaces": [
+        {
+          "type": "Patient Rooms",
+          "count": 48,
+          "unitArea": 320,
+          "totalArea": 15360,
+          "targetArea": 15360,
+          "requirements": [
+            "Private bathroom",
+            "Family zone",
+            "Medical gases"
+          ],
+          "adjacencies": [
+            "Nurse station",
+            "Clean utility",
+            "Soiled utility"
+          ]
+        },
+        {
+          "type": "Operating Suites",
+          "count": 6,
+          "unitArea": 600,
+          "totalArea": 3600,
+          "targetArea": 3600,
+          "requirements": [
+            "Sterile environment",
+            "Equipment integration",
+            "HEPA filtration"
+          ],
+          "adjacencies": [
+            "Pre-op",
+            "Recovery",
+            "Central sterile",
+            "Staff areas"
+          ]
+        },
+        {
+          "type": "Emergency Department",
+          "count": 1,
+          "unitArea": 8500,
+          "totalArea": 8500,
+          "targetArea": 9000,
+          "requirements": [
+            "Trauma bays",
+            "Triage",
+            "Waiting",
+            "Ambulance access"
+          ],
+          "adjacencies": [
+            "Main entrance",
+            "Imaging",
+            "Laboratory",
+            "Pharmacy"
+          ]
+        },
+        {
+          "type": "Diagnostic Imaging",
+          "count": 1,
+          "unitArea": 4200,
+          "totalArea": 4200,
+          "targetArea": 4200,
+          "requirements": [
+            "MRI suite",
+            "CT scan",
+            "X-ray rooms",
+            "Lead shielding"
+          ],
+          "adjacencies": [
+            "Emergency",
+            "Outpatient",
+            "Patient transport"
+          ]
+        },
+        {
+          "type": "Laboratory",
+          "count": 1,
+          "unitArea": 2800,
+          "totalArea": 2800,
+          "targetArea": 3000,
+          "requirements": [
+            "Specimen processing",
+            "Equipment",
+            "Fume hoods"
+          ],
+          "adjacencies": [
+            "Pneumatic tube system",
+            "Pathology",
+            "Phlebotomy"
+          ]
+        },
+        {
+          "type": "Support/Circulation",
+          "count": 1,
+          "unitArea": 65000,
+          "totalArea": 65000,
+          "targetArea": 62000,
+          "requirements": [
+            "Patient transport",
+            "Staff circulation",
+            "Family areas"
+          ],
+          "adjacencies": [
+            "All clinical areas",
+            "Parking",
+            "Service access"
+          ]
+        }
+      ],
+      "performance": {
+        "programCompliance": 98,
+        "adjacencyScore": 94,
+        "efficiencyRatio": 72,
+        "daylightAccess": 78,
+        "circulationRatio": 28
+      },
+      "massStudies": [
+        {
+          "id": 1,
+          "name": "Option A - Tower + Podium",
+          "floors": 5,
+          "footprint": 25000,
+          "height": 75,
+          "daylightScore": 88,
+          "efficiency": 0.74,
+          "notes": "Patient tower over diagnostic podium"
+        },
+        {
+          "id": 2,
+          "name": "Option B - Linear Bar",
+          "floors": 3,
+          "footprint": 42000,
+          "height": 55,
+          "daylightScore": 85,
+          "efficiency": 0.7,
+          "notes": "Horizontal organization, easier wayfinding"
+        }
+      ]
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "pronouns": "she/her",
+      "pronunciation": "SAIR-ah JOHN-sun",
+      "title": "Project Manager",
+      "department": "Architecture",
+      "email": "sarah.johnson@aecmind.com",
+      "phone": "+1 (555) 123-4567",
+      "location": "San Francisco, CA",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+      "status": "active",
+      "workload": 85,
+      "projects": [
+        "Hillcrest Primary School",
+        "Civic Center Renovation"
+      ],
+      "skills": [
+        "Project Management",
+        "AutoCAD",
+        "Revit",
+        "Leadership"
+      ],
+      "certifications": [
+        "PMP",
+        "LEED AP"
+      ],
+      "experience": "8 years",
+      "joinDate": "2018-03-15",
+      "lastActive": "2 minutes ago",
+      "timezone": "PST",
+      "workingHours": "9:00 AM - 6:00 PM",
+      "softwareProficiency": [
+        {
+          "name": "Revit",
+          "level": "Expert",
+          "years": 5
+        },
+        {
+          "name": "AutoCAD",
+          "level": "Advanced",
+          "years": 8
+        },
+        {
+          "name": "Microsoft Project",
+          "level": "Expert",
+          "years": 6
+        },
+        {
+          "name": "Photoshop",
+          "level": "Intermediate",
+          "years": 3
+        },
+        {
+          "name": "SketchUp",
+          "level": "Intermediate",
+          "years": 4
+        }
+      ],
+      "languages": [
+        "English (Native)",
+        "Spanish (Conversational)"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mike Chen",
+      "pronouns": "he/him",
+      "pronunciation": "mike chen",
+      "title": "Senior Architect",
+      "department": "Architecture",
+      "email": "mike.chen@aecmind.com",
+      "phone": "+1 (555) 234-5678",
+      "location": "San Francisco, CA",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+      "status": "active",
+      "workload": 92,
+      "projects": [
+        "Westline Tower",
+        "Tech Campus Phase 2"
+      ],
+      "skills": [
+        "Architectural Design",
+        "BIM",
+        "Revit",
+        "3D Modeling"
+      ],
+      "certifications": [
+        "AIA",
+        "LEED AP BD+C"
+      ],
+      "experience": "12 years",
+      "joinDate": "2016-07-20",
+      "lastActive": "15 minutes ago",
+      "timezone": "PST",
+      "workingHours": "8:30 AM - 5:30 PM",
+      "softwareProficiency": [
+        {
+          "name": "Revit",
+          "level": "Expert",
+          "years": 10
+        },
+        {
+          "name": "Rhino",
+          "level": "Expert",
+          "years": 8
+        },
+        {
+          "name": "AutoCAD",
+          "level": "Expert",
+          "years": 12
+        },
+        {
+          "name": "V-Ray",
+          "level": "Advanced",
+          "years": 6
+        },
+        {
+          "name": "Grasshopper",
+          "level": "Advanced",
+          "years": 5
+        },
+        {
+          "name": "Enscape",
+          "level": "Intermediate",
+          "years": 3
+        }
+      ],
+      "languages": [
+        "English (Native)",
+        "Mandarin (Native)"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Dr. Emily Rodriguez",
+      "pronouns": "she/her",
+      "pronunciation": "em-i-lee ro-DREE-guez",
+      "title": "Sustainability Director",
+      "department": "Sustainability",
+      "email": "emily.rodriguez@aecmind.com",
+      "phone": "+1 (555) 345-6789",
+      "location": "Berkeley, CA",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+      "status": "active",
+      "workload": 78,
+      "projects": [
+        "All Projects - Sustainability Oversight"
+      ],
+      "skills": [
+        "LEED",
+        "Energy Modeling",
+        "LCA",
+        "Green Building"
+      ],
+      "certifications": [
+        "LEED Fellow",
+        "WELL AP",
+        "PhD Environmental Engineering"
+      ],
+      "experience": "15 years",
+      "joinDate": "2017-01-10",
+      "lastActive": "1 hour ago",
+      "timezone": "PST",
+      "workingHours": "9:00 AM - 5:00 PM",
+      "softwareProficiency": [
+        {
+          "name": "EnergyPlus",
+          "level": "Expert",
+          "years": 12
+        },
+        {
+          "name": "eQUEST",
+          "level": "Expert",
+          "years": 10
+        },
+        {
+          "name": "Tally",
+          "level": "Advanced",
+          "years": 8
+        },
+        {
+          "name": "IES VE",
+          "level": "Advanced",
+          "years": 6
+        },
+        {
+          "name": "Revit",
+          "level": "Intermediate",
+          "years": 5
+        },
+        {
+          "name": "Excel",
+          "level": "Expert",
+          "years": 15
+        }
+      ],
+      "languages": [
+        "English (Native)",
+        "Spanish (Native)",
+        "Portuguese (Conversational)"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "David Kim",
+      "pronouns": "he/him",
+      "pronunciation": "DAY-vid kim",
+      "title": "MEP Engineer",
+      "department": "Engineering",
+      "email": "david.kim@aecmind.com",
+      "phone": "+1 (555) 456-7890",
+      "location": "Oakland, CA",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+      "status": "busy",
+      "workload": 95,
+      "projects": [
+        "Southridge Medical Center",
+        "New Hope Clinic"
+      ],
+      "skills": [
+        "HVAC Design",
+        "Electrical Systems",
+        "Plumbing",
+        "Energy Analysis"
+      ],
+      "certifications": [
+        "PE",
+        "CEM"
+      ],
+      "experience": "10 years",
+      "joinDate": "2019-05-15",
+      "lastActive": "30 minutes ago",
+      "timezone": "PST",
+      "workingHours": "8:00 AM - 5:00 PM",
+      "softwareProficiency": [
+        {
+          "name": "AutoCAD MEP",
+          "level": "Expert",
+          "years": 8
+        },
+        {
+          "name": "Revit MEP",
+          "level": "Expert",
+          "years": 7
+        },
+        {
+          "name": "HAP",
+          "level": "Advanced",
+          "years": 6
+        },
+        {
+          "name": "AGi32",
+          "level": "Intermediate",
+          "years": 4
+        },
+        {
+          "name": "SKM PowerTools",
+          "level": "Advanced",
+          "years": 5
+        },
+        {
+          "name": "TRACE 700",
+          "level": "Intermediate",
+          "years": 3
+        }
+      ],
+      "languages": [
+        "English (Fluent)",
+        "Korean (Native)"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Alex Thompson",
+      "pronouns": "they/them",
+      "pronunciation": "AL-eks TOMP-sun",
+      "title": "Junior Architect",
+      "department": "Architecture",
+      "email": "alex.thompson@aecmind.com",
+      "phone": "+1 (555) 567-8901",
+      "location": "San Francisco, CA",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop&crop=face",
+      "status": "active",
+      "workload": 70,
+      "projects": [
+        "Marina District Housing",
+        "Hillcrest Primary School"
+      ],
+      "skills": [
+        "Design",
+        "Revit",
+        "Rendering",
+        "Sustainability"
+      ],
+      "certifications": [
+        "EIT",
+        "LEED Green Associate"
+      ],
+      "experience": "3 years",
+      "joinDate": "2022-08-01",
+      "lastActive": "5 minutes ago",
+      "timezone": "PST",
+      "workingHours": "9:00 AM - 6:00 PM",
+      "softwareProficiency": [
+        {
+          "name": "Revit",
+          "level": "Advanced",
+          "years": 3
+        },
+        {
+          "name": "Rhino",
+          "level": "Intermediate",
+          "years": 2
+        },
+        {
+          "name": "V-Ray",
+          "level": "Intermediate",
+          "years": 2
+        },
+        {
+          "name": "Photoshop",
+          "level": "Advanced",
+          "years": 4
+        },
+        {
+          "name": "InDesign",
+          "level": "Advanced",
+          "years": 3
+        },
+        {
+          "name": "Enscape",
+          "level": "Advanced",
+          "years": 2
+        }
+      ],
+      "languages": [
+        "English (Native)",
+        "French (Intermediate)"
+      ]
+    }
+  ],
+  "teamDepartments": [
+    "Architecture",
+    "Engineering",
+    "Sustainability",
+    "Project Management",
+    "Business Development"
+  ],
+  "teamStatuses": [
+    "active",
+    "busy",
+    "away",
+    "offline"
+  ],
+  "teamStats": [
+    {
+      "iconName": "Users",
+      "count": 32,
+      "labelMobile": "Total",
+      "labelDesktop": "Total Members",
+      "bgColor": "bg-gradient-to-br from-blue-500 to-blue-600"
+    },
+    {
+      "iconName": "UserCheck",
+      "count": 28,
+      "labelMobile": "Active",
+      "labelDesktop": "Active Now",
+      "bgColor": "bg-gradient-to-br from-green-500 to-green-600",
+      "trend": "+5",
+      "trendText": "vs yesterday"
+    },
+    {
+      "iconName": "Award",
+      "count": 89,
+      "labelMobile": "Certified",
+      "labelDesktop": "Certifications",
+      "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600"
+    },
+    {
+      "iconName": "Globe",
+      "count": 5,
+      "labelMobile": "Depts",
+      "labelDesktop": "Departments",
+      "bgColor": "bg-gradient-to-br from-orange-500 to-orange-600"
+    }
+  ],
+  "upcomingMeetings": [
+    {
+      "id": 1,
+      "title": "Design Review - Civic Center",
+      "date": "Today",
+      "time": "2:00 PM - 3:30 PM",
+      "attendees": 8,
+      "type": "Design Review",
+      "project": "Civic Center",
+      "status": "upcoming",
+      "hasRecording": false,
+      "color": "from-blue-500 to-blue-600",
+      "accentColor": "blue"
+    },
+    {
+      "id": 2,
+      "title": "Weekly Team Standup",
+      "date": "Tomorrow",
+      "time": "9:00 AM - 9:30 AM",
+      "attendees": 12,
+      "type": "Team Meeting",
+      "project": "All Projects",
+      "status": "upcoming",
+      "hasRecording": false,
+      "color": "from-green-500 to-green-600",
+      "accentColor": "green"
+    }
+  ],
+  "recentMeetings": [
+    {
+      "id": 3,
+      "title": "Client Presentation - Westline Tower",
+      "date": "Yesterday",
+      "time": "3:00 PM - 4:00 PM",
+      "attendees": 6,
+      "type": "Client Meeting",
+      "project": "Westline Tower",
+      "status": "completed",
+      "hasRecording": true,
+      "hasSummary": true,
+      "transcript": "Available",
+      "color": "from-purple-500 to-purple-600",
+      "accentColor": "purple"
+    },
+    {
+      "id": 4,
+      "title": "Structural Engineering Review",
+      "date": "Dec 1, 2024",
+      "time": "10:00 AM - 11:30 AM",
+      "attendees": 5,
+      "type": "Technical Review",
+      "project": "Marina District",
+      "status": "completed",
+      "hasRecording": true,
+      "hasSummary": true,
+      "transcript": "Available",
+      "color": "from-amber-500 to-orange-500",
+      "accentColor": "amber"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "1",
+      "title": "Hillcrest Primary School - Design Services Agreement",
+      "client": "Hillcrest School District",
+      "project": "Hillcrest Primary School",
+      "type": "Design Services",
+      "status": "active",
+      "value": "$2.8M",
+      "startDate": "2024-01-15",
+      "endDate": "2025-08-30",
+      "riskLevel": "low",
+      "riskFactors": [],
+      "lastReviewed": "2024-01-15",
+      "keyTerms": [
+        "Standard AIA B101",
+        "LEED Gold requirement",
+        "Phase-based payments"
+      ],
+      "unusualClauses": [],
+      "legalIssues": []
+    },
+    {
+      "id": "2",
+      "title": "Southridge Medical Center - Architecture Agreement",
+      "client": "Southridge Health Systems",
+      "project": "Southridge Medical Center",
+      "type": "Design Services",
+      "status": "completed",
+      "value": "$8.5M",
+      "startDate": "2023-01-10",
+      "endDate": "2024-12-15",
+      "riskLevel": "medium",
+      "riskFactors": [
+        "Non-standard indemnification",
+        "Accelerated schedule"
+      ],
+      "lastReviewed": "2023-01-10",
+      "keyTerms": [
+        "Modified AIA B101",
+        "Medical equipment coordination",
+        "24/7 operational requirements"
+      ],
+      "unusualClauses": [
+        "Client retains right to halt construction for operational needs"
+      ],
+      "legalIssues": [
+        {
+          "id": 1,
+          "issue": "Change order dispute - Pharmacy layout",
+          "status": "resolved",
+          "date": "2024-03-15",
+          "resolution": "Additional services agreement signed"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Westline Tower - Design-Build Partnership",
+      "client": "Westline Properties",
+      "project": "Westline Tower",
+      "type": "Design-Build",
+      "status": "under_review",
+      "value": "$12.0M",
+      "startDate": "2024-03-01",
+      "endDate": "2026-06-30",
+      "riskLevel": "high",
+      "riskFactors": [
+        "Joint liability exposure",
+        "Performance guarantees",
+        "Liquidated damages clause"
+      ],
+      "lastReviewed": "2024-02-28",
+      "keyTerms": [
+        "Design-build integrated delivery",
+        "Performance guarantees",
+        "Shared risk model"
+      ],
+      "unusualClauses": [
+        "Architect liable for contractor performance issues",
+        "Liquidated damages of $10K/day for delays",
+        "Client approval required for all team changes"
+      ],
+      "legalIssues": []
+    },
+    {
+      "id": "4",
+      "title": "Marina District Housing - Master Services Agreement",
+      "client": "Bay Area Housing",
+      "project": "Marina District Housing",
+      "type": "Master Services",
+      "status": "draft",
+      "value": "$4.2M",
+      "startDate": "2024-04-01",
+      "endDate": "2027-03-31",
+      "riskLevel": "medium",
+      "riskFactors": [
+        "Multi-year commitment",
+        "Volume-based pricing"
+      ],
+      "lastReviewed": "2024-03-20",
+      "keyTerms": [
+        "3-year master agreement",
+        "Multiple project phases",
+        "Affordable housing requirements"
+      ],
+      "unusualClauses": [
+        "Exclusive services provision for all housing projects"
+      ],
+      "legalIssues": []
+    }
+  ],
+  "caStats": [
+    {
+      "iconName": "MessageSquare",
+      "count": 8,
+      "labelMobile": "Open RFIs",
+      "labelDesktop": "Open RFIs",
+      "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+      "trend": "+2",
+      "trendText": "this week",
+      "trendColorInverted": true
+    },
+    {
+      "iconName": "FileText",
+      "count": 12,
+      "labelMobile": "Pending",
+      "labelDesktop": "Pending Submittals",
+      "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+      "trend": "-1",
+      "trendText": "this week",
+      "trendColorInverted": true
+    },
+    {
+      "iconName": "AlertTriangle",
+      "count": 3,
+      "labelMobile": "Overdue",
+      "labelDesktop": "Overdue Items",
+      "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+      "trend": "0",
+      "trendText": "this week",
+      "trendColorInverted": true
+    },
+    {
+      "iconName": "Clock",
+      "count": 4.2,
+      "labelMobile": "Response",
+      "labelDesktop": "Avg Response Time",
+      "bgColor": "bg-gradient-to-br from-orange-500 to-red-600",
+      "trend": "-0.8d",
+      "trendText": "this week",
+      "trendColorInverted": false
+    }
+  ],
+  "rfis": [
+    {
+      "id": 1,
+      "number": "RFI-001",
+      "title": "Curtain Wall Connection Detail at Level 3",
+      "project": "Westline Tower",
+      "submittedBy": "General Contractor",
+      "assignedTo": "Mike Chen",
+      "status": "pending_response",
+      "priority": "high",
+      "submitDate": "2024-03-15",
+      "dueDate": "2024-03-22",
+      "description": "Clarification needed on curtain wall mullion connection to structural steel at Level 3 perimeter. Detail A-101 shows standard connection but field conditions differ.",
+      "attachments": [
+        "Field Photo 1.jpg",
+        "Detail A-101.pdf"
+      ],
+      "responses": [],
+      "category": "Structural",
+      "phase": "Construction Documents"
+    },
+    {
+      "id": 2,
+      "number": "RFI-002",
+      "title": "HVAC Equipment Access in Mechanical Room",
+      "project": "Southridge Medical Center",
+      "submittedBy": "MEP Contractor",
+      "assignedTo": "David Kim",
+      "status": "responded",
+      "priority": "medium",
+      "submitDate": "2024-03-12",
+      "dueDate": "2024-03-19",
+      "responseDate": "2024-03-18",
+      "description": "Equipment access route conflicts with overhead piping. Request confirmation of equipment removal procedure during maintenance.",
+      "attachments": [
+        "MEP Plan.pdf",
+        "Equipment Spec.pdf"
+      ],
+      "responses": [
+        {
+          "id": 1,
+          "author": "David Kim",
+          "date": "2024-03-18",
+          "content": "Provide 2' min clearance on east side. Relocate condensate drain as shown in sketch.",
+          "attachments": [
+            "Revised Detail.pdf"
+          ]
+        }
+      ],
+      "category": "MEP",
+      "phase": "Construction Administration"
+    },
+    {
+      "id": 3,
+      "number": "RFI-003",
+      "title": "Fire Rating Requirement for Corridor Walls",
+      "project": "Hillcrest Primary School",
+      "submittedBy": "Drywall Contractor",
+      "assignedTo": "Sarah Johnson",
+      "status": "pending_response",
+      "priority": "high",
+      "submitDate": "2024-03-20",
+      "dueDate": "2024-03-27",
+      "description": "Corridor wall assembly fire rating unclear. Plans show 1-hour but code analysis indicates 2-hour required for egress corridor.",
+      "attachments": [
+        "Code Research.pdf",
+        "Wall Assembly.pdf"
+      ],
+      "responses": [],
+      "category": "Life Safety",
+      "phase": "Construction Administration"
+    }
+  ],
+  "submittals": [
+    {
+      "id": 1,
+      "number": "SUB-001",
+      "title": "Curtain Wall System - Glazing and Mullions",
+      "project": "Westline Tower",
+      "submittedBy": "Curtain Wall Contractor",
+      "reviewedBy": "Mike Chen",
+      "status": "approved_noted",
+      "submitDate": "2024-03-10",
+      "reviewDate": "2024-03-17",
+      "dueDate": "2024-03-24",
+      "specification": "08 44 00",
+      "description": "Shop drawings and product data for unitized curtain wall system including glazing units and structural mullions.",
+      "attachments": [
+        "Shop Drawings.pdf",
+        "Product Data.pdf",
+        "Test Reports.pdf"
+      ],
+      "notes": "Approved with notes: Verify thermal break continuity at corners per detail 7/A-501",
+      "category": "Envelope",
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "number": "SUB-002",
+      "title": "Medical Gas System Components",
+      "project": "Southridge Medical Center",
+      "submittedBy": "Medical Gas Contractor",
+      "reviewedBy": "Linda Rodriguez",
+      "status": "revise_resubmit",
+      "submitDate": "2024-03-08",
+      "reviewDate": "2024-03-15",
+      "dueDate": "2024-03-22",
+      "specification": "23 51 00",
+      "description": "Medical gas outlets, alarm panels, and zone valves for patient care areas.",
+      "attachments": [
+        "Product Catalog.pdf",
+        "Installation Manual.pdf"
+      ],
+      "notes": "Revise and resubmit: Zone valve locations conflict with ceiling grid. Provide alternatives.",
+      "category": "MEP",
+      "priority": "high"
+    },
+    {
+      "id": 3,
+      "number": "SUB-003",
+      "title": "Classroom Furniture Systems",
+      "project": "Hillcrest Primary School",
+      "submittedBy": "Furniture Contractor",
+      "reviewedBy": "Sarah Johnson",
+      "status": "under_review",
+      "submitDate": "2024-03-18",
+      "dueDate": "2024-03-25",
+      "specification": "12 50 00",
+      "description": "Modular classroom furniture including desks, chairs, and storage systems.",
+      "attachments": [
+        "Furniture Specs.pdf",
+        "Layout Plans.pdf"
+      ],
+      "notes": "",
+      "category": "Furniture",
+      "priority": "medium"
+    }
+  ],
+  "bulletins": [
+    {
+      "id": 1,
+      "number": "ASI-001",
+      "title": "Lobby Floor Pattern Revision",
+      "project": "Westline Tower",
+      "issuedBy": "Mike Chen",
+      "issueDate": "2024-03-14",
+      "description": "Revise lobby floor stone pattern per client request. Change from running bond to herringbone pattern.",
+      "impact": "Schedule: +2 days, Cost: +$8,500",
+      "status": "issued",
+      "attachments": [
+        "Revised Floor Plan.pdf"
+      ],
+      "category": "Design Change"
+    },
+    {
+      "id": 2,
+      "number": "PCO-001",
+      "title": "Additional Nurse Station Power Outlets",
+      "project": "Southridge Medical Center",
+      "issuedBy": "Linda Rodriguez",
+      "issueDate": "2024-03-16",
+      "description": "Add (4) additional duplex outlets at each nurse station per end user requirements.",
+      "impact": "Schedule: No impact, Cost: +$2,400",
+      "status": "pending_approval",
+      "attachments": [
+        "Power Plan Addendum.pdf"
+      ],
+      "category": "Change Order"
+    }
+  ],
+  "assets": [
+    {
+      "id": 1,
+      "filename": "hillcrest_exterior_dusk_01.jpg",
+      "type": "image",
+      "project": "Hillcrest Primary School",
+      "uploadDate": "2024-03-10",
+      "size": "4.2 MB",
+      "dimensions": "4032x3024",
+      "photographer": "Sarah Johnson",
+      "tags": [
+        "exterior",
+        "dusk",
+        "main entrance",
+        "brick facade",
+        "lighting"
+      ],
+      "aiTags": {
+        "people": [],
+        "materials": [
+          "red brick",
+          "glass curtain wall",
+          "metal roofing",
+          "concrete walkway"
+        ],
+        "vegetation": [
+          "mature oak trees",
+          "ornamental grasses",
+          "planted beds"
+        ],
+        "lighting": [
+          "warm interior lighting",
+          "landscape lighting",
+          "golden hour"
+        ],
+        "weather": [
+          "clear sky",
+          "sunset"
+        ],
+        "season": "fall"
+      },
+      "location": "Main entrance, west facade",
+      "equipment": "Canon EOS R5, 24-105mm f/4",
+      "description": "Exterior dusk shot showing main entrance with warm interior lighting visible through large windows",
+      "downloadCount": 45,
+      "isFavorite": true,
+      "thumbnail": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 2,
+      "filename": "medical_center_lobby_interior.jpg",
+      "type": "image",
+      "project": "Southridge Medical Center",
+      "uploadDate": "2024-03-12",
+      "size": "3.8 MB",
+      "dimensions": "3840x2560",
+      "photographer": "Mike Chen",
+      "tags": [
+        "interior",
+        "lobby",
+        "reception",
+        "natural light",
+        "healing environment"
+      ],
+      "aiTags": {
+        "people": [
+          "receptionist",
+          "visitors sitting"
+        ],
+        "materials": [
+          "wood paneling",
+          "terrazzo flooring",
+          "glass railings",
+          "acoustic panels"
+        ],
+        "vegetation": [
+          "living wall",
+          "potted plants",
+          "green interior landscaping"
+        ],
+        "lighting": [
+          "natural daylight",
+          "pendant lighting",
+          "soft ambient"
+        ],
+        "furniture": [
+          "reception desk",
+          "seating area",
+          "planters"
+        ],
+        "colors": [
+          "warm wood tones",
+          "sage green",
+          "neutral palette"
+        ]
+      },
+      "location": "Main lobby, first floor",
+      "equipment": "Sony α7R IV, 16-35mm f/2.8",
+      "description": "Hospital lobby featuring living wall and natural materials creating healing environment",
+      "downloadCount": 78,
+      "isFavorite": false,
+      "thumbnail": "https://images.unsplash.com/photo-1551884931-dc5e3b26de7e?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 3,
+      "filename": "westline_tower_construction_progress.jpg",
+      "type": "image",
+      "project": "Westline Tower",
+      "uploadDate": "2024-03-15",
+      "size": "5.1 MB",
+      "dimensions": "4500x3000",
+      "photographer": "Construction Team",
+      "tags": [
+        "construction",
+        "progress",
+        "structural",
+        "concrete",
+        "crane"
+      ],
+      "aiTags": {
+        "people": [
+          "construction workers",
+          "hard hats"
+        ],
+        "materials": [
+          "concrete",
+          "rebar",
+          "structural steel",
+          "scaffolding"
+        ],
+        "vegetation": [],
+        "equipment": [
+          "tower crane",
+          "concrete pump",
+          "safety equipment"
+        ],
+        "phase": "structural phase",
+        "weather": [
+          "overcast",
+          "working conditions"
+        ]
+      },
+      "location": "Main tower, level 15",
+      "equipment": "iPhone 14 Pro",
+      "description": "Construction progress showing structural concrete pour for tower level 15",
+      "downloadCount": 23,
+      "isFavorite": false,
+      "thumbnail": "https://images.unsplash.com/photo-1541976590-713941681591?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 4,
+      "filename": "civic_center_courtyard_spring.jpg",
+      "type": "image",
+      "project": "Civic Center Renovation",
+      "uploadDate": "2024-03-18",
+      "size": "6.2 MB",
+      "dimensions": "5184x3456",
+      "photographer": "Emily Rodriguez",
+      "tags": [
+        "exterior",
+        "courtyard",
+        "landscape",
+        "spring",
+        "community space"
+      ],
+      "aiTags": {
+        "people": [
+          "families",
+          "children playing",
+          "elderly on benches"
+        ],
+        "materials": [
+          "natural stone paving",
+          "corten steel planters",
+          "wood benches"
+        ],
+        "vegetation": [
+          "cherry blossoms",
+          "native grasses",
+          "shade trees",
+          "perennial beds"
+        ],
+        "lighting": [
+          "natural daylight",
+          "dappled shade"
+        ],
+        "weather": [
+          "sunny",
+          "spring day"
+        ],
+        "activities": [
+          "community gathering",
+          "outdoor dining",
+          "playground"
+        ]
+      },
+      "location": "Central courtyard",
+      "equipment": "Nikon D850, 24-70mm f/2.8",
+      "description": "Spring view of renovated courtyard with cherry blossoms in bloom and active community use",
+      "downloadCount": 92,
+      "isFavorite": true,
+      "thumbnail": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 5,
+      "filename": "team_meeting_conference_room.jpg",
+      "type": "image",
+      "project": "Internal/Office",
+      "uploadDate": "2024-03-20",
+      "size": "2.9 MB",
+      "dimensions": "3200x2133",
+      "photographer": "David Kim",
+      "tags": [
+        "interior",
+        "office",
+        "meeting",
+        "team",
+        "collaboration"
+      ],
+      "aiTags": {
+        "people": [
+          "Sarah Johnson",
+          "Mike Chen",
+          "Emily Rodriguez",
+          "project team"
+        ],
+        "materials": [
+          "glass conference table",
+          "acoustic ceiling",
+          "LED lighting"
+        ],
+        "vegetation": [],
+        "furniture": [
+          "conference chairs",
+          "presentation screen",
+          "whiteboards"
+        ],
+        "technology": [
+          "video conferencing",
+          "wireless presentation",
+          "collaborative tools"
+        ]
+      },
+      "location": "Conference Room B, 3rd floor",
+      "equipment": "Canon EOS R6, 24-70mm f/2.8",
+      "description": "Project team meeting in main conference room reviewing design plans",
+      "downloadCount": 15,
+      "isFavorite": false,
+      "thumbnail": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 6,
+      "filename": "library_reading_garden_detail.jpg",
+      "type": "image",
+      "project": "Riverfront Library",
+      "uploadDate": "2024-03-22",
+      "size": "4.7 MB",
+      "dimensions": "4200x2800",
+      "photographer": "Alex Thompson",
+      "tags": [
+        "exterior",
+        "landscape",
+        "garden",
+        "detail",
+        "materials"
+      ],
+      "aiTags": {
+        "people": [
+          "library visitors",
+          "students reading"
+        ],
+        "materials": [
+          "weathered wood decking",
+          "concrete retaining walls",
+          "steel trellis"
+        ],
+        "vegetation": [
+          "japanese maple",
+          "hostas",
+          "ferns",
+          "moss",
+          "bamboo screening"
+        ],
+        "lighting": [
+          "filtered daylight",
+          "shade patterns"
+        ],
+        "furniture": [
+          "wooden benches",
+          "reading nooks"
+        ],
+        "water": [
+          "rain garden",
+          "drainage features"
+        ]
+      },
+      "location": "Reading garden, east side",
+      "equipment": "Fujifilm X-T5, 35mm f/1.4",
+      "description": "Detail of reading garden showing integration of natural materials with native plantings",
+      "downloadCount": 67,
+      "isFavorite": true,
+      "thumbnail": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=400&h=300&fit=crop"
+    }
+  ],
+  "assetProjects": [
+    {
+      "value": "all",
+      "label": "All Projects"
+    },
+    {
+      "value": "Hillcrest Primary School",
+      "label": "Hillcrest Primary"
+    },
+    {
+      "value": "Southridge Medical Center",
+      "label": "Southridge Medical"
+    },
+    {
+      "value": "Westline Tower",
+      "label": "Westline Tower"
+    },
+    {
+      "value": "Civic Center Renovation",
+      "label": "Civic Center"
+    }
+  ],
+  "assetTypes": [
+    {
+      "value": "all",
+      "label": "All Types"
+    },
+    {
+      "value": "image",
+      "label": "Images"
+    },
+    {
+      "value": "video",
+      "label": "Videos"
+    },
+    {
+      "value": "document",
+      "label": "Documents"
+    }
+  ],
+  "assetDateRanges": [
+    {
+      "value": "all",
+      "label": "All Time"
+    },
+    {
+      "value": "week",
+      "label": "This Week"
+    },
+    {
+      "value": "month",
+      "label": "This Month"
+    },
+    {
+      "value": "year",
+      "label": "This Year"
+    }
+  ],
+  "assetStats": [
+    {
+      "iconName": "Image",
+      "count": 2847,
+      "labelMobile": "Total",
+      "labelDesktop": "Total Assets",
+      "bgColor": "bg-gradient-to-br from-indigo-500 to-indigo-600"
+    },
+    {
+      "iconName": "Download",
+      "count": 423,
+      "labelMobile": "Downloads",
+      "labelDesktop": "Downloads",
+      "bgColor": "bg-gradient-to-br from-green-500 to-green-600",
+      "trend": "+67",
+      "trendText": "this month"
+    },
+    {
+      "iconName": "Star",
+      "count": 156,
+      "labelMobile": "Favorites",
+      "labelDesktop": "Favorites",
+      "bgColor": "bg-gradient-to-br from-yellow-500 to-amber-600"
+    },
+    {
+      "iconName": "Sparkles",
+      "count": "94%",
+      "labelMobile": "AI Tagged",
+      "labelDesktop": "AI Tagged",
+      "bgColor": "bg-gradient-to-br from-purple-500 to-purple-600",
+      "trend": "+12%",
+      "trendText": "this quarter"
+    }
+  ],
+  "assetSearchSuggestions": [
+    "Find dusk shots of mass timber projects with Japanese maple in foreground",
+    "Show interior photos with living walls and natural lighting",
+    "Images of Sarah Johnson and Mike Chen in project meetings",
+    "Exterior shots with brick facades and landscape lighting",
+    "Construction photos showing concrete work with cranes",
+    "Courtyard spaces with cherry blossoms and community activities",
+    "Conference rooms with video conferencing equipment",
+    "Reading areas with wood materials and filtered daylight"
+  ],
+  "aiSearchSuggestions": [
+    "Civic Center project timeline and milestones",
+    "Westline Tower budget breakdown",
+    "Team availability this week",
+    "Recent meeting notes with recordings",
+    "Structural drawings Phase 2 updates",
+    "Documents updated in last 7 days"
+  ],
+  "timesheetCards": [
+    {
+      "iconName": "Clock",
+      "count": 7.5,
+      "labelMobile": "Today's Hours",
+      "labelDesktop": "Today's Hours",
+      "bgColor": "bg-gradient-to-br from-cyan-500 to-emerald-600",
+      "trend": "+0.5",
+      "trendText": "vs yesterday"
+    },
+    {
+      "iconName": "TrendingUp",
+      "count": 38.5,
+      "labelMobile": "This Week",
+      "labelDesktop": "This Week",
+      "bgColor": "bg-gradient-to-br from-cyan-500 to-emerald-600",
+      "trend": "+2.5",
+      "trendText": "vs last week"
+    },
+    {
+      "iconName": "Target",
+      "count": "85%",
+      "labelMobile": "Utilization",
+      "labelDesktop": "Utilization",
+      "bgColor": "bg-gradient-to-br from-cyan-500 to-emerald-600",
+      "trend": "+3%",
+      "trendText": "vs last week"
+    },
+    {
+      "iconName": "BarChart3",
+      "count": "82%",
+      "labelMobile": "Billable %",
+      "labelDesktop": "Billable %",
+      "bgColor": "bg-gradient-to-br from-cyan-500 to-emerald-600",
+      "trend": "+1%",
+      "trendText": "vs last week"
+    }
+  ],
+  "utilizationTrends": {
+    "title": "Utilization Trends",
+    "value": "85.2%",
+    "subtitle": "Average Utilization",
+    "delta": 3.2,
+    "deltaDirection": "up"
+  },
+  "projectDistribution": [
+    {
+      "name": "Westline Tower",
+      "percentage": 45,
+      "color": "bg-cyan-500"
+    },
+    {
+      "name": "Tech Campus Phase 2",
+      "percentage": 25,
+      "color": "bg-emerald-500"
+    },
+    {
+      "name": "Hillcrest School",
+      "percentage": 20,
+      "color": "bg-teal-500"
+    }
+  ],
+  "timesheets": [
+    {
+      "id": 1,
+      "date": "2024-03-18",
+      "userId": 2,
+      "userName": "Mike Chen",
+      "userRole": "Senior Architect",
+      "totalHours": 8.5,
+      "billableHours": 7.0,
+      "utilization": 82.4,
+      "status": "submitted",
+      "entries": [
+        {
+          "projectId": 1,
+          "projectName": "Westline Tower",
+          "projectCode": "WT-2024",
+          "phase": "Design Development",
+          "task": "Design coordination meeting",
+          "hours": 2.0,
+          "billable": true,
+          "description": "Coordinated structural and MEP systems integration",
+          "aiSuggested": false
+        },
+        {
+          "projectId": 1,
+          "projectName": "Westline Tower",
+          "projectCode": "WT-2024",
+          "phase": "Design Development",
+          "task": "BIM modeling and coordination",
+          "hours": 4.0,
+          "billable": true,
+          "description": "Updated Revit model with structural changes, coordinated MEP routing",
+          "aiSuggested": false
+        },
+        {
+          "projectId": 2,
+          "projectName": "Tech Campus Phase 2",
+          "projectCode": "TCP2-2024",
+          "phase": "Schematic Design",
+          "task": "Design development",
+          "hours": 1.0,
+          "billable": true,
+          "description": "Facade studies and material selection",
+          "aiSuggested": false
+        },
+        {
+          "projectId": null,
+          "projectName": "Administrative",
+          "projectCode": "ADM-2024",
+          "phase": "General",
+          "task": "Team meeting",
+          "hours": 1.0,
+          "billable": false,
+          "description": "Weekly team meeting and project updates",
+          "aiSuggested": true
+        },
+        {
+          "projectId": null,
+          "projectName": "Professional Development",
+          "projectCode": "PD-2024",
+          "phase": "Training",
+          "task": "AEC Mind training",
+          "hours": 0.5,
+          "billable": false,
+          "description": "Platform training session",
+          "aiSuggested": true
+        }
+      ],
+      "aiGeneratedHours": 1.5,
+      "confidenceScore": 89
+    },
+    {
+      "id": 2,
+      "date": "2024-03-19",
+      "userId": 2,
+      "userName": "Mike Chen",
+      "userRole": "Senior Architect",
+      "totalHours": 9.0,
+      "billableHours": 8.0,
+      "utilization": 88.9,
+      "status": "draft",
+      "entries": [
+        {
+          "projectId": 1,
+          "projectName": "Westline Tower",
+          "projectCode": "WT-2024",
+          "phase": "Design Development",
+          "task": "Client presentation preparation",
+          "hours": 3.0,
+          "billable": true,
+          "description": "Prepared presentation materials and renderings for client review",
+          "aiSuggested": true
+        },
+        {
+          "projectId": 1,
+          "projectName": "Westline Tower",
+          "projectCode": "WT-2024",
+          "phase": "Design Development",
+          "task": "Design review and coordination",
+          "hours": 2.5,
+          "billable": true,
+          "description": "Reviewed consultant drawings and coordinated design changes",
+          "aiSuggested": false
+        },
+        {
+          "projectId": 3,
+          "projectName": "Hillcrest Primary School",
+          "projectCode": "HPS-2024",
+          "phase": "Construction Administration",
+          "task": "RFI responses",
+          "hours": 1.5,
+          "billable": true,
+          "description": "Responded to RFIs regarding window details and material specifications",
+          "aiSuggested": true
+        },
+        {
+          "projectId": 2,
+          "projectName": "Tech Campus Phase 2",
+          "projectCode": "TCP2-2024",
+          "phase": "Schematic Design",
+          "task": "Design development",
+          "hours": 1.0,
+          "billable": true,
+          "description": "Continued facade design and sustainability analysis",
+          "aiSuggested": false
+        },
+        {
+          "projectId": null,
+          "projectName": "Business Development",
+          "projectCode": "BD-2024",
+          "phase": "Proposals",
+          "task": "Proposal preparation",
+          "hours": 1.0,
+          "billable": false,
+          "description": "Worked on Marina District Housing proposal",
+          "aiSuggested": true
+        }
+      ],
+      "aiGeneratedHours": 6.0,
+      "confidenceScore": 92
+    }
+  ],
+  "aiActivityData": [
+    {
+      "time": "09:15 AM",
+      "activity": "Teams meeting joined",
+      "project": "Westline Tower",
+      "duration": "2h 15min",
+      "confidence": 95,
+      "description": "Design coordination meeting with structural team"
+    },
+    {
+      "time": "11:45 AM",
+      "activity": "Revit file opened",
+      "project": "Westline Tower",
+      "duration": "3h 30min",
+      "confidence": 88,
+      "description": "BIM modeling - Level 15-18 architectural elements"
+    },
+    {
+      "time": "02:30 PM",
+      "activity": "Email thread",
+      "project": "Tech Campus Phase 2",
+      "duration": "45min",
+      "confidence": 72,
+      "description": "Correspondence regarding facade material selection"
+    },
+    {
+      "time": "03:15 PM",
+      "activity": "Photoshop editing",
+      "project": "Westline Tower",
+      "duration": "1h 15min",
+      "confidence": 85,
+      "description": "Presentation rendering post-processing"
+    }
+  ],
+  "timesheetPageData": {
+    "title": "Timesheet Intelligence",
+    "subtitle": "AI-powered time tracking with automatic activity detection and intelligent allocation",
+    "subtitleMobile": "AI-powered time tracking",
+    "iconName": "Clock",
+    "bgGradient": "from-cyan-600 via-teal-600 to-emerald-600",
+    "iconBgClass": "bg-white/20",
+    "textColorClass": "text-white",
+    "subtitleColorClass": "text-green-100",
+    "actions": [
+      "Add Entry",
+      "Export",
+      "Submit"
+    ]
+  },
+  "leaderboardFilters": {
+    "searchPlaceholder": {
+      "mobile": "Search...",
+      "desktop": "Search people, projects, achievements..."
+    },
+    "timePeriods": [
+      {
+        "value": "weekly",
+        "label": "This Week"
+      },
+      {
+        "value": "monthly",
+        "label": "This Month"
+      },
+      {
+        "value": "quarterly",
+        "label": "This Quarter"
+      },
+      {
+        "value": "yearly",
+        "label": "This Year"
+      }
+    ]
+  },
+  "leaderboardPeople": [
+    {
+      "id": 1,
+      "rank": 1,
+      "previousRank": 2,
+      "name": "Dr. Emily Rodriguez",
+      "title": "Sustainability Director",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+      "score": 2850,
+      "projects": [
+        "All Projects - Sustainability Lead"
+      ],
+      "achievements": [
+        {
+          "name": "Carbon Champion",
+          "icon": "Leaf",
+          "color": "text-green-600",
+          "description": "5+ projects under 2030 targets"
+        },
+        {
+          "name": "LEED Master",
+          "icon": "Award",
+          "color": "text-blue-600",
+          "description": "10+ LEED certifications"
+        },
+        {
+          "name": "Innovation Leader",
+          "icon": "Sparkles",
+          "color": "text-purple-600",
+          "description": "Novel sustainability strategies"
+        }
+      ],
+      "monthlyProgress": [
+        {
+          "month": "Jan",
+          "score": 2650
+        },
+        {
+          "month": "Feb",
+          "score": 2720
+        },
+        {
+          "month": "Mar",
+          "score": 2850
+        }
+      ],
+      "metrics": {
+        "carbonReduction": 67,
+        "energyEfficiency": 89,
+        "renewableEnergy": 78,
+        "waterConservation": 82
+      },
+      "streak": 12
+    },
+    {
+      "id": 2,
+      "rank": 2,
+      "previousRank": 1,
+      "name": "Sarah Johnson",
+      "title": "Project Manager",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+      "score": 2720,
+      "projects": [
+        "Hillcrest Primary",
+        "Civic Center"
+      ],
+      "achievements": [
+        {
+          "name": "Project Hero",
+          "icon": "Building",
+          "color": "text-orange-600",
+          "description": "Exceptional project delivery"
+        },
+        {
+          "name": "Team Player",
+          "icon": "Users",
+          "color": "text-cyan-600",
+          "description": "Outstanding collaboration"
+        },
+        {
+          "name": "Efficiency Expert",
+          "icon": "Target",
+          "color": "text-emerald-600",
+          "description": "Consistent high efficiency"
+        }
+      ],
+      "monthlyProgress": [
+        {
+          "month": "Jan",
+          "score": 2580
+        },
+        {
+          "month": "Feb",
+          "score": 2650
+        },
+        {
+          "month": "Mar",
+          "score": 2720
+        }
+      ],
+      "metrics": {
+        "carbonReduction": 72,
+        "energyEfficiency": 84,
+        "renewableEnergy": 65,
+        "waterConservation": 88
+      },
+      "streak": 8
+    },
+    {
+      "id": 3,
+      "rank": 3,
+      "previousRank": 3,
+      "name": "Mike Chen",
+      "title": "Senior Architect",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+      "score": 2580,
+      "projects": [
+        "Westline Tower",
+        "Tech Campus"
+      ],
+      "achievements": [
+        {
+          "name": "Design Master",
+          "icon": "Star",
+          "color": "text-yellow-600",
+          "description": "Exceptional design quality"
+        },
+        {
+          "name": "BIM Expert",
+          "icon": "Zap",
+          "color": "text-blue-600",
+          "description": "Advanced modeling skills"
+        },
+        {
+          "name": "Mentor",
+          "icon": "Heart",
+          "color": "text-pink-600",
+          "description": "Guides junior team members"
+        }
+      ],
+      "monthlyProgress": [
+        {
+          "month": "Jan",
+          "score": 2420
+        },
+        {
+          "month": "Feb",
+          "score": 2500
+        },
+        {
+          "month": "Mar",
+          "score": 2580
+        }
+      ],
+      "metrics": {
+        "carbonReduction": 58,
+        "energyEfficiency": 91,
+        "renewableEnergy": 72,
+        "waterConservation": 76
+      },
+      "streak": 6
+    },
+    {
+      "id": 4,
+      "rank": 4,
+      "previousRank": 5,
+      "name": "David Kim",
+      "title": "MEP Engineer",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+      "score": 2450,
+      "projects": [
+        "Medical Centers",
+        "Healthcare"
+      ],
+      "achievements": [
+        {
+          "name": "Energy Optimizer",
+          "icon": "Zap",
+          "color": "text-orange-600",
+          "description": "Exceptional HVAC efficiency"
+        },
+        {
+          "name": "System Integrator",
+          "icon": "Target",
+          "color": "text-teal-600",
+          "description": "Seamless MEP coordination"
+        }
+      ],
+      "monthlyProgress": [
+        {
+          "month": "Jan",
+          "score": 2280
+        },
+        {
+          "month": "Feb",
+          "score": 2360
+        },
+        {
+          "month": "Mar",
+          "score": 2450
+        }
+      ],
+      "metrics": {
+        "carbonReduction": 65,
+        "energyEfficiency": 95,
+        "renewableEnergy": 58,
+        "waterConservation": 79
+      },
+      "streak": 4
+    },
+    {
+      "id": 5,
+      "rank": 5,
+      "previousRank": 4,
+      "name": "Alex Thompson",
+      "title": "Junior Architect",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop&crop=face",
+      "score": 2320,
+      "projects": [
+        "Marina District",
+        "Hillcrest School"
+      ],
+      "achievements": [
+        {
+          "name": "Rising Star",
+          "icon": "Star",
+          "color": "text-purple-600",
+          "description": "Rapid skill development"
+        },
+        {
+          "name": "Future Leader",
+          "icon": "Crown",
+          "color": "text-indigo-600",
+          "description": "Leadership potential"
+        }
+      ],
+      "monthlyProgress": [
+        {
+          "month": "Jan",
+          "score": 2100
+        },
+        {
+          "month": "Feb",
+          "score": 2210
+        },
+        {
+          "month": "Mar",
+          "score": 2320
+        }
+      ],
+      "metrics": {
+        "carbonReduction": 52,
+        "energyEfficiency": 78,
+        "renewableEnergy": 68,
+        "waterConservation": 71
+      },
+      "streak": 3
+    }
+  ],
+  "projectLeaderboard": [
+    {
+      "id": 1,
+      "rank": 1,
+      "projectName": "Hillcrest Primary School",
+      "projectType": "Educational",
+      "teamLead": "Sarah Johnson",
+      "score": 94,
+      "metrics": {
+        "sustainabilityScore": 96,
+        "onTimeDelivery": 98,
+        "budgetPerformance": 95,
+        "clientSatisfaction": 92
+      },
+      "certification": "LEED Gold",
+      "status": "completed"
+    },
+    {
+      "id": 2,
+      "rank": 2,
+      "projectName": "Southridge Medical Center",
+      "projectType": "Healthcare",
+      "teamLead": "Linda Rodriguez",
+      "score": 91,
+      "metrics": {
+        "sustainabilityScore": 94,
+        "onTimeDelivery": 88,
+        "budgetPerformance": 92,
+        "clientSatisfaction": 90
+      },
+      "certification": "LEED Platinum",
+      "status": "completed"
+    },
+    {
+      "id": 3,
+      "rank": 3,
+      "projectName": "Tech Campus Phase 2",
+      "projectType": "Commercial",
+      "teamLead": "Mike Chen",
+      "score": 88,
+      "metrics": {
+        "sustainabilityScore": 89,
+        "onTimeDelivery": 91,
+        "budgetPerformance": 85,
+        "clientSatisfaction": 87
+      },
+      "certification": "Living Building",
+      "status": "in_progress"
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "name": "Carbon Champion",
+      "description": "Achieve 50%+ carbon reduction on 5+ projects",
+      "rarity": "legendary",
+      "icon": "Leaf",
+      "totalEarned": 2,
+      "points": 500
+    },
+    {
+      "id": 2,
+      "name": "LEED Master",
+      "description": "Lead team to LEED Platinum on 3+ projects",
+      "rarity": "epic",
+      "icon": "Award",
+      "totalEarned": 1,
+      "points": 300
+    },
+    {
+      "id": 3,
+      "name": "Innovation Leader",
+      "description": "Implement novel sustainability strategy",
+      "rarity": "rare",
+      "icon": "Sparkles",
+      "totalEarned": 2,
+      "points": 200
+    },
+    {
+      "id": 4,
+      "name": "Team Player",
+      "description": "Outstanding collaboration on 10+ projects",
+      "rarity": "uncommon",
+      "icon": "Users",
+      "totalEarned": 3,
+      "points": 100
+    }
+  ],
+  "challenges": [
+    {
+      "id": 1,
+      "name": "March Madness",
+      "description": "Achieve highest energy efficiency in March",
+      "type": "monthly",
+      "progress": 78,
+      "target": 100,
+      "reward": "250 points + Energy Master badge",
+      "deadline": "2024-03-31",
+      "participants": 12,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Zero Waste Week",
+      "description": "Minimize construction waste across all projects",
+      "type": "weekly",
+      "progress": 45,
+      "target": 100,
+      "reward": "150 points + Waste Warrior badge",
+      "deadline": "2024-03-24",
+      "participants": 8,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "Innovation Sprint",
+      "description": "Propose new sustainability strategy",
+      "type": "quarterly",
+      "progress": 23,
+      "target": 100,
+      "reward": "500 points + Innovation Pioneer badge",
+      "deadline": "2024-06-30",
+      "participants": 15,
+      "status": "active"
+    }
+  ],
+  "searchResults": [
+    {
+      "id": "1",
+      "title": "Project overview discussion for Civic Center",
+      "content": "The Civic Center project includes office space, retail, and public amenities...",
+      "type": "conversation",
+      "relevance": 95,
+      "freshness": 98,
+      "authority": 85,
+      "timestamp": "2 hours ago",
+      "source": "Chat History",
+      "documentRank": 1,
+      "semanticMatch": 92
+    },
+    {
+      "id": "2",
+      "title": "Civic Center - Design Development Report",
+      "content": "This document outlines the design development phase requirements...",
+      "type": "document",
+      "relevance": 88,
+      "freshness": 85,
+      "authority": 95,
+      "timestamp": "1 day ago",
+      "source": "Project Files",
+      "documentRank": 2,
+      "semanticMatch": 94
+    },
+    {
+      "id": "3",
+      "title": "Weekly Design Review - Civic Center",
+      "content": "Discussed progress on DD phase, reviewed structural systems...",
+      "type": "meeting",
+      "relevance": 82,
+      "freshness": 70,
+      "authority": 80,
+      "timestamp": "3 days ago",
+      "source": "Meeting Notes",
+      "documentRank": 3,
+      "semanticMatch": 89
+    },
+    {
+      "id": "4",
+      "title": "Westline Tower Budget Analysis",
+      "content": "Comprehensive budget breakdown for the Westline Tower construction project...",
+      "type": "project",
+      "relevance": 79,
+      "freshness": 65,
+      "authority": 90,
+      "timestamp": "5 days ago",
+      "source": "Financial Reports",
+      "documentRank": 4,
+      "semanticMatch": 85
+    },
+    {
+      "id": "5",
+      "title": "Marina District Team Coordination",
+      "content": "Discussion about team assignments and project timeline for Marina District development...",
+      "type": "conversation",
+      "relevance": 76,
+      "freshness": 60,
+      "authority": 75,
+      "timestamp": "1 week ago",
+      "source": "Chat History",
+      "documentRank": 5,
+      "semanticMatch": 88
+    },
+    {
+      "id": "6",
+      "title": "Structural Drawings Phase 2 - Technical Review",
+      "content": "Technical review of structural drawings for phase 2 construction elements...",
+      "type": "document",
+      "relevance": 73,
+      "freshness": 45,
+      "authority": 88,
+      "timestamp": "2 weeks ago",
+      "source": "Technical Documents",
+      "documentRank": 6,
+      "semanticMatch": 91
+    },
+    {
+      "id": "7",
+      "title": "Construction Progress Meeting - Phase 1",
+      "content": "Monthly progress review covering milestones, issues, and next steps...",
+      "type": "meeting",
+      "relevance": 71,
+      "freshness": 40,
+      "authority": 82,
+      "timestamp": "3 weeks ago",
+      "source": "Meeting Notes",
+      "documentRank": 7,
+      "semanticMatch": 86
+    },
+    {
+      "id": "8",
+      "title": "Downtown Revitalization Initiative",
+      "content": "Strategic planning document for the downtown area development project...",
+      "type": "project",
+      "relevance": 68,
+      "freshness": 35,
+      "authority": 92,
+      "timestamp": "1 month ago",
+      "source": "Strategic Plans",
+      "documentRank": 8,
+      "semanticMatch": 83
+    },
+    {
+      "id": "9",
+      "title": "Client Requirements Discussion - Westline",
+      "content": "Detailed conversation about client needs and project specifications...",
+      "type": "conversation",
+      "relevance": 65,
+      "freshness": 30,
+      "authority": 78,
+      "timestamp": "6 weeks ago",
+      "source": "Chat History",
+      "documentRank": 9,
+      "semanticMatch": 80
+    },
+    {
+      "id": "10",
+      "title": "Environmental Impact Assessment",
+      "content": "Comprehensive environmental study for the proposed construction sites...",
+      "type": "document",
+      "relevance": 62,
+      "freshness": 25,
+      "authority": 94,
+      "timestamp": "2 months ago",
+      "source": "Regulatory Documents",
+      "documentRank": 10,
+      "semanticMatch": 77
+    }
+  ],
+  "notificationHeader": {
+    "title": "Notifications",
+    "description": "Stay updated with meetings, project changes, and system alerts"
+  },
+  "notifications": [
+    {
+      "id": 1,
+      "type": "meeting",
+      "title": "Meeting starting soon",
+      "message": "Design Review - Civic Center starts in 15 minutes",
+      "timestamp": "15 minutes",
+      "priority": "high",
+      "unread": true,
+      "actions": [
+        {
+          "label": "Join Meeting",
+          "variant": "default"
+        },
+        {
+          "label": "Dismiss",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "summary",
+      "title": "Meeting summary ready",
+      "message": "Summary for \"Weekly Team Standup\" is now available",
+      "timestamp": "1 hour ago",
+      "priority": "medium",
+      "unread": true,
+      "actions": [
+        {
+          "label": "View Summary",
+          "variant": "outline"
+        },
+        {
+          "label": "Mark as Read",
+          "variant": "ghost"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "project",
+      "title": "Project update",
+      "message": "Westline Tower phase moved to Construction Documents",
+      "timestamp": "2 hours ago",
+      "priority": "medium",
+      "unread": false,
+      "actions": [
+        {
+          "label": "View Project",
+          "variant": "outline"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "team",
+      "title": "New team member",
+      "message": "Emma Rodriguez joined the Westline Tower project",
+      "timestamp": "1 day ago",
+      "priority": "low",
+      "unread": false,
+      "actions": [
+        {
+          "label": "View Profile",
+          "variant": "outline"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "system",
+      "title": "Integration status",
+      "message": "Deltek connection needs to be renewed",
+      "timestamp": "2 days ago",
+      "priority": "medium",
+      "unread": false,
+      "actions": [
+        {
+          "label": "Reconnect",
+          "variant": "outline"
+        },
+        {
+          "label": "Dismiss",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
 }
